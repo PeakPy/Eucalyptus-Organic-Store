@@ -126,3 +126,6 @@ class WishlistProductModel(models.Model):
 
 # style: minor formatting and tidy
 
+
+# style: minor formatting and tidy
+
