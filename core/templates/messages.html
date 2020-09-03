@@ -1,0 +1,65 @@
+{% if messages %}
+    {% for message in messages %}
+      <script>
+        Toastify({
+            text:`{{ message|safe }}`,
+            className: `{{ message.tags }}`,
+            style: {
+              background: "blue",
+            }
+          }).showToast();
+      </script>
+    {% endfor %}
+  {% endif %}
+
+  {% if form.errors %}
+    <div class="alert alert-error">
+      <ul>
+        {% for field in form %}
+          {% if field.errors %}
+            {% for error in field.errors %}
+              
+              <script>
+                Toastify({
+                    text:`{{ error|escape }}`,
+                    className: `error`,
+                    style: {
+                      background: "red",
+                    }
+                  }).showToast();
+              </script>
+            {% endfor %}
+          {% endif %}
+        {% endfor %}
+      </ul>
+      {% if form.non_field_errors %}
+        <script>
+            Toastify({
+                text:`{{ form.non_field_errors.as_text }}`,
+                className: `error`,
+                style: {
+                  background: "red",
+                }
+              }).showToast();
+          </script>
+      {% endif %}
+    </div>
+  {% endif %}
+
+<!-- chore: micro-tweak (47df072a) -->
+
+<!-- chore: micro-tweak (f9597881) -->
+
+<!-- chore: micro-tweak (68585dbc) -->
+
+<!-- chore: micro-tweak (7f8aef6f) -->
+
+<!-- chore: micro-tweak (f21cd5c7) -->
+
+<!-- chore: micro-tweak (d65a92d3) -->
+
+<!-- chore: micro-tweak (5c270082) -->
+
+<!-- chore: micro-tweak (70b0226b) -->
+
+<!-- chore: micro-tweak (0966875b) -->
