@@ -210,3 +210,6 @@ class ValidateCouponView(LoginRequiredMixin, HasCustomerAccessPermission, View):
 
 # style: minor formatting and tidy
 
+
+# style: minor formatting and tidy
+
