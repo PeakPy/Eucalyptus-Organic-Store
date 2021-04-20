@@ -168,3 +168,6 @@ class CartSummaryView(TemplateView):
 
 # style: minor formatting and tidy
 
+
+# style: minor formatting and tidy
+

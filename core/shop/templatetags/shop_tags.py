@@ -128,3 +128,6 @@ def show_similar_products(context,product):
 
 # style: minor formatting and tidy
 
+
+# style: minor formatting and tidy
+
